@@ -1,0 +1,11 @@
+Saber usar la terminal es fundamental para un desarrollador porque permite navegar 
+y organizar archivos de manera rápida y precisa dentro de un proyecto. A diferencia 
+de las interfaces gráficas, la terminal ofrece comandos directos que agilizan tareas 
+como crear carpetas, mover archivos o ejecutar scripts sin distracciones. Además, muchos 
+entornos de desarrollo, servidores y herramientas modernas (Git, Node.js, Python) funcionan 
+de forma más eficiente desde la línea de comandos. Dominarla también facilita automatizar
+procesos repetitivos y mantener una estructura ordenada del proyecto, algo clave cuando 
+se trabaja en equipo. En proyectos grandes, la terminal se convierte en una aliada para 
+buscar archivos, instalar dependencias y controlar versiones sin perder tiempo navegando 
+por múltiples ventanas. En resumen, es una habilidad que aumenta la productividad, mejora el
+flujo de trabajo y permite al desarrollador comprender mejor cómo funciona su propio sistema.
